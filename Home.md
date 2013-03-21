@@ -1,10 +1,12 @@
-# Hadoop Geoprocessing Tools
+# Geoprocessing Tools for Hadoop
 
 The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about) tools listed below are provided to simplify interaction between ArcGIS and Hadoop components.  They are written in python.
 
-* **HadoopTools.pyt** - Toolbox definition for ArcGIS along with Copy To HDFS and Copy From HDFS
-* **JSONUtil.py** - Conversion from features to JSON and back
-* **OozieUtil.py** - Interaction with Oozie workflow scheduler 
+* [Copy From HDFS](.#copy-from-hdfs)
+* [Copy To HDFS](.#copy-to-hdfs)
+* [Execute Workflow](.#execute-workflow)
+* [Features To JSON](.#features-to-json)
+* [JSON To Features](.#json-to-features)
 
 ---
 
@@ -18,6 +20,7 @@ The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about
 
 ### Copy To HDFS
 *Copy To HDFS* copies a local file to a remote file with the option to either append or overwrite an existing file in the remote HDFS.  
+
 ### Execute Workflow
 *Execute Workflow* executes an Oozie workflow application on a Hadoop system with the Oozie component installed.
 
