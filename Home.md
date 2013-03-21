@@ -1,7 +1,5 @@
 # Hadoop Geoprocessing Tools
 
-[Test](#copy-from-hdfs)
-
 The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about) tools listed below are provided to simplify interaction between ArcGIS and Hadoop components.  They are written in python.
 
 * **HadoopTools.pyt** - Toolbox definition for ArcGIS along with Copy To HDFS and Copy From HDFS
