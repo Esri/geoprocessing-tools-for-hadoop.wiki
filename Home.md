@@ -1,5 +1,7 @@
 # Hadoop Geoprocessing Tools
 
+[Test](#copy-from-hdfs)
+
 The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about) tools listed below are provided to simplify interaction between ArcGIS and Hadoop components.  They are written in python.
 
 * **HadoopTools.pyt** - Toolbox definition for ArcGIS along with Copy To HDFS and Copy From HDFS
@@ -25,6 +27,6 @@ The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about
 * This geoprocessing tool expects that the workflow XML has already been copied to HDFS and that the job properties file supplied to the tool points to that workflow.
 
 ### Features To JSON
-*Features to JSON* converts a feature class to a JSON file format.  The JSON file format can be either Enclosed JSON or Unenclosed JSON.  See [JSON Formats](https://github.com/Esri/spatial-framework-hadoop/wiki/JSON-Formats).
+*Features to JSON* converts a feature class to a JSON file format.  The JSON file format can be either Enclosed JSON or Unenclosed JSON.  See [JSON Formats](https://github.com/Esri/spatial-framework-for-hadoop/wiki/JSON-Formats).
 ### JSON To Features
 *JSON to Features* converts a JSON file to a feature layer
