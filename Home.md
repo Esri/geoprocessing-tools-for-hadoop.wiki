@@ -23,12 +23,12 @@ The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about
 ### Copy To HDFS
 *Copy To HDFS* copies a local file to a remote file with the option to either append or overwrite an existing file in the remote HDFS.  
 
-![Screenshot of Copy To HDFS](copy-to-hdfs.png)
+![Screenshot of Copy To HDFS](wiki/copy-to-hdfs.png)
 
 ### Execute Workflow
 *Execute Workflow* executes an Oozie workflow application on a Hadoop system with the Oozie component installed.
 
-![Screenshot of Execute Workflow](execute-oozie-workflow.png)
+![Screenshot of Execute Workflow](wiki/execute-oozie-workflow.png)
 
 > **Usage Notes**
 * This geoprocessing tool expects that the workflow XML has already been copied to HDFS and that the job properties file supplied to the tool points to that workflow.
@@ -36,9 +36,9 @@ The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about
 ### Features To JSON
 *Features to JSON* converts a feature class to a JSON file format.  The JSON file format can be either Enclosed JSON or Unenclosed JSON.  See [JSON Formats](https://github.com/Esri/spatial-framework-for-hadoop/wiki/JSON-Formats).
 
-![Screenshot of Features To JSON](features-to-json.png)
+![Screenshot of Features To JSON](wiki/features-to-json.png)
 
 ### JSON To Features
 *JSON to Features* converts a JSON file to a feature layer
 
-![Screenshot of JSON To Features](json-to-features.png)
+![Screenshot of JSON To Features](wiki/json-to-features.png)
