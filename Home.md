@@ -16,9 +16,9 @@ The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about
 ![Screenshot of Copy From HDFS](wiki/copy-from-hdfs.png)
 
 > **Usage Notes**
-* If the remote path is a **directory** and the local path is a **directory**, each file from the remote directory will be copied to the local directory.
-* If the remote path is a **directory** and the local path is a **file**, each file from the remote directory will be appended to the local file with a new line to separate each file.
 * If the remote path is a **file** and the local path is a **file**, the remote file will be copied to the local file path.
+* If the remote path is a **directory** and the local path is a **file**, each file from the remote directory will be appended to the local file with a new line to separate each file.
+
 
 ### Copy To HDFS
 *Copy To HDFS* copies a local file to a remote file with the option to either append or overwrite an existing file in the remote HDFS.  
