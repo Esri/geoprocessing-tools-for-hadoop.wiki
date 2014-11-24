@@ -1,6 +1,8 @@
 # Geoprocessing Tools for Hadoop
 
-The [geoprocessing](http://resources.arcgis.com/content/geoprocessing/10.0/about) tools listed below are provided to simplify interaction between ArcGIS and Hadoop components.  They are written in python.
+> [Here](https://github.com/Esri/gis-tools-for-hadoop/wiki) are sample tutorials of these tools.
+
+The [geoprocessing](http://resources.arcgis.com/en/help/main/10.1/index.html#//002s00000001000000) tools listed below are provided to simplify interaction between ArcGIS and Hadoop components.  They are written in python.
 
 * [Copy From HDFS](.#copy-from-hdfs)
 * [Copy To HDFS](.#copy-to-hdfs)
