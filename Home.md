@@ -28,7 +28,7 @@ The [geoprocessing](http://resources.arcgis.com/en/help/main/10.1/index.html#//0
 
 ![Screenshot of Copy To HDFS](wiki/copy-to-hdfs.png)
 > **Usage Notes**
-* To fill in this GP tool, see the [tutorial on copying Features to HDFS](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-a-Feature-Class-into-HDFSS)
+* To fill in this GP tool, see the [tutorial on copying Features to HDFS](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-a-Feature-Class-into-HDFS)
 
 ### Execute Workflow
 *Execute Workflow* executes an Oozie workflow application on a Hadoop system with the Oozie component installed.
